@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="nn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YFF - Skuleportefølje</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Yrkesfagleg fordjuping (YFF)</h1>
+        <p>1IMA - Praksis og prosjekt</p>
+        <button id="theme-toggle">Bytt til mørkt tema</button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">⬅ Tilbake til framsida</a></li>
+        </ul>
+    </nav>
+
+    <main class="section-container">
+        <section class="card">
+            <h2>Om faget </h2>
+            <p>Her legg eg ut loggar, refleksjonar og oppgåver frå praksisperiodane mine og andre prosjekt i YFF.</p>
+        </section>
+
+        <section class="card">
+            <h2>Mine oppgåver</h2>
+            <ul>
+                <li><strong></strong> Kva eg lærte ute i bedrift. <a href="#">Les meir her</a></li>
+                <li><strong></strong> Eit prosjekt om arbeidslivet. <a href="#">Sjå dokumentet</a></li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Bilete frå praksis </h2>
+            <div class="image-gallery" style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; margin-top: 20px;">
+                <img class="gallery-img" src="praksis1.jpg" alt="Bilete frå praksis 1" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;">
+                <img class="gallery-img" src="praksis2.jpg" alt="Bilete frå praksis 2" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;">
+            </div>
+        </section>
+    </main>
+
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="enlarged-img">
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Skuleportefølje - 1IMA Stord VGS. Laga med semantisk HTML og ekstern CSS/JS.</p>
+    </footer>
+
+</body>
+</html>

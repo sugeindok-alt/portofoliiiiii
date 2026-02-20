@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="nn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teknologiforståelse - Skuleportefølje</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Teknologiforståelse</h1>
+        <p>1IMA/IKM1002</p>
+        <button id="theme-toggle">Bytt til mørkt tema</button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">⬅ Tilbake til framsida</a></li>
+        </ul>
+    </nav>
+
+    <main class="section-container">
+        <section class="card">
+            <h2>Datamaskinens oppbygging</h2>
+            <p>Her er ein oversikt over dei 8 viktigaste komponentane i ein PC. Hald peikaren over korta for å lese kva dei gjer!</p>
+            
+            <div class="flip-card-container">
+                
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3> CPU</h3>
+                            <p>(Prosessor)</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Hjernen i datamaskina. Utfører alle instruksjonar og utrekningar i høg fart.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3> GPU</h3>
+                            <p>(Skjermkort)</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Tek seg av alt som har med grafikk og bilete å gjere. Veldig viktig for 3D-spel og videoredigering.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3> RAM</h3>
+                            <p>(Arbeidsminne)</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Korttidsminnet til PC-en. Lagrar data som CPU-en treng lynrask tilgang til akkurat no.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3> Hovudkort</h3>
+                            <p>(Motherboard)</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Sjølve «ryggrada». Koplar alle dei andre komponentane saman slik at dei kan snakke med kvarandre.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3> PSU</h3>
+                            <p>(Strømforsyning)</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Gjer om straumen frå stikkontakten i veggen til straum som PC-delane kan bruke trygt.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3> SSD / HDD</h3>
+                            <p>(Lagring)</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Langtidsminnet. Her blir operativsystem (t.d. Windows), spel, bilete og filer lagra permanent.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3> Kjøling</h3>
+                            <p>(Vifter/Vasskjøling)</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Syt for at komponentane (spesielt CPU og GPU) ikkje overopphetar under tung bruk.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3> Kabinett</h3>
+                            <p>(PC-kasse)</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Boksen som held alt saman, vernar delane mot støv og skadar, og styrer luftstraumen.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="card">
+            <h2> Biletgalleri: Mitt oppsett / Skuleprosjekt</h2>
+            <p>Her kjem bilete eg har teke av PC-bygging eller andre teknologiprosjekt (klikk for å forstørre):</p>
+            
+            <div class="image-gallery" style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; margin-top: 20px;">
+                <img class="gallery-img" src="Screenshot 2026-02-20 090402.png" alt="Bilete av ein CPU" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;">
+                <img class="gallery-img" src="Screenshot 2025-12-12 113455.png" alt="Bilete av eit skjermkort" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;">
+            </div>
+        </section>
+
+    </main>
+
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="enlarged-img">
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Skuleportefølje - 1IMA Stord VGS.</p>
+    </footer>
+
+</body>
+</html>

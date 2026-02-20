@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="nn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kroppsøving - Skuleportefølje</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Kroppsøving </h1>
+        <p>1IMA</p>
+        <button id="theme-toggle">Bytt til mørkt tema</button>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">⬅ Tilbake til framsida</a></li>
+        </ul>
+    </nav>
+    <main class="section-container">
+        <section class="card">
+            <h2>Aktivitet og helse </h2>
+            <p>, eigne mål og planar for kroppsøvingsfaget.</p>
+            <ul>
+                <li><strong>Eigevurdering:</strong> Refleksjon etter uthaldstest. <a href="#">Les her</a></li>
+                <li><strong>Treningsplan:</strong> Min 4-vekers styrkeplan. <a href="#">Sjå plan</a></li>
+            </ul>
+        </section>
+        <section class="card">
+            <h2>Bilete frå aktivitetar</h2>
+            <div class="image-gallery" style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; margin-top: 20px;">
+                <img class="gallery-img" src="gym1.jpg" alt="Bilete frå gymtimen" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;">
+            </div>
+        </section>
+    </main>
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="enlarged-img">
+    </div>
+    <footer>
+        <p>&copy; 2026 Skuleportefølje - 1IMA Stord VGS.</p>
+    </footer>
+</body>
+</html>
