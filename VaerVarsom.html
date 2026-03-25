@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="nn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vær Varsom - Konseptutvikling</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <style>
+        
+        .multi-column {
+            column-count: 2;
+            column-gap: 30px;
+            column-rule: 1px solid var(--text-muted);
+        }
+        
+        @media (max-width: 768px) {
+            .multi-column {
+                column-count: 1; 
+            }
+        }
+
+        .ai-deklarasjon {
+            background-color: rgba(99, 102, 241, 0.1);
+            border-left: 4px solid var(--primary);
+            padding: 15px;
+            margin-bottom: 30px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Vær Varsom-plakaten</h1>
+        <p>1IMA/IKM1003 - Konseptutvikling og programmering</p>
+        <button id="theme-toggle">Bytt til mørkt tema</button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">⬅ Tilbake til framsida</a></li>
+            <li><a href="konseptutvikling.html">⬅ Tilbake til Konseptutvikling</a></li>
+        </ul>
+    </nav>
+
+    <main class="section-container">
+
+        <div class="ai-deklarasjon hidden-scroll">
+            <h3>Bruk av AI i denne oppgåva</h3>
+            <p><strong>Verktøy:</strong> Gemini 3.1 Pro</p>
+            <p><strong>Korleis det vart brukt:</strong> Eg brukte AI til å hjelpe meg med å strukturere HTML-koden, skrive utkast til fagtekstane og casene, samt til å implementere W3Schools-krava (kolonner og article-tags). Eg har lese gjennom og kvalitetssikra alle svara for å sjekke at dei stemmer overens med Vær Varsom-plakaten og pensum, og tilpassa språket til nynorsk slik at det passar porteføljen min.</p>
+        </div>
+
+        <article class="card hidden-scroll">
+            <h2>Oppgåve 1: Finn døme i media</h2>
+            
+            <div class="multi-column">
+                <h3>1. Aktuell nyheitssak</h3>
+                <p><strong>Sak:</strong> "Lokalpolitikar går av etter budsjettsmell i kommunen" (Døme frå lokalavis).</p>
+                <p><strong>Kvifor eg valde saken:</strong> Eg valde denne fordi den viser korleis media har ei viktig vaktbikkjerolle når det gjeld å passe på korleis offentlege midlar blir brukt, noko som er kjernen i samfunnsoppdraget til pressa.</p>
+
+                <h3>2. Punkt frå VVP som saken følgjer</h3>
+                <ul>
+                    <li><strong>VVP 1.4:</strong> Det er pressa sin rett å informere om det som skjer i samfunnet og avdekke kritikkverdige forhold (budsjettsmellen).</li>
+                    <li><strong>VVP 3.2:</strong> Vere kritisk i val av kjelder og kontrollere at opplysningar som blir gitt, er korrekte. Saka hadde fleire kjelder, både revisor og andre politikarar.</li>
+                </ul>
+
+                <h3>3. Eit utfordrande punkt for journalistane</h3>
+                <p><strong>VVP 4.14:</strong> Dei som vert utsette for sterke skuldingar skal ha høve til samtidig imøtegåing (tilsvarsrett). Det kan vere vanskeleg å få tak i ein politikar som akkurat har gått av i skam, men journalisten må prøve alt for å la personen forsvare seg i same sak.</p>
+
+                <h3>4. Refleksjon</h3>
+                <p>Presseetiske omsyn gjer at saken blir skriven på ein meir nøytral og sakleg måte enn om det berre var eit rykte. Journalisten kan ikkje berre skrive "Han stal pengar", men må bruke presise omgrep som "overskreid budsjettet utan godkjenning". Saken må balansere omsynet til at samfunnet treng å vite, mot omsynet til politikaren si personlege belastning (VVP 4.1). Dette gjer at språket blir dempa, og alle partar får kome til orde. Viss ikkje pressa hadde følgt desse reglane, kunne det fort blitt ein gapestokk i staden for skikkeleg journalistikk.</p>
+            </div>
+        </article>
+
+        <article class="card hidden-scroll">
+            <h2>Oppgåve 2: Kva ville du gjort som redaktør?</h2>
+            <h3>Vurdering av tips om medelev</h3>
+            <p><strong>Kva eg må ta omsyn til:</strong> Som redaktør i ei lokalavis har eg ansvaret for alt som blir publisert. Sjølv om hendinga skjedde på ein skule og er dramatisk, må eg vurdere personvernet til den unge personen som vart teken av politiet sterkt. Ein avisomtale med namn og bilete kan øydeleggje framtida til ein ungdom før den har starta, spesielt i eit lite lokalsamfunn.</p>
+            
+            <p><strong>Relevante punkt i Vær Varsom-plakaten:</strong></p>
+            <ul>
+                <li><strong>VVP 4.8:</strong> Omsyn til barn. Når barn blir omtalt, er det god presseskikk å ta omsyn til konsekvensane for barnet. Identifisering av barn i kriminalsaker skal ein vere svært varsam med.</li>
+                <li><strong>VVP 4.7:</strong> Ver varsam med bruk av namn og bilete og andre klare identifikasjonsteikn på personar som blir omtalt i samband med straffbare forhold.</li>
+            </ul>
+
+            <p><strong>Kva eg ville gjort:</strong> Eg ville <strong>avvist</strong> å publisere saken slik tipset kom inn. Viss hendinga førte til evakuering av skulen eller stor uro i lokalsamfunnet, ville eg <strong>endra saken</strong>: Eg ville ha skrive ein kort, nøytral notis om at "Politiet har hatt ein aksjon på skulen", men heilt anonymisert eleven. Eg ville ikkje brukt namn, bilete, alder eller klasse, for å beskytte barnet (VVP 4.8).</p>
+        </article>
+
+        <article class="card hidden-scroll">
+            <h2>Oppgåve 3: Eigen miniversjon av VVP (For TikTok, IG, YouTube)</h2>
+            <p>Her er mine 6 enkle reglar for ungdom som deler innhald på sosiale medium:</p>
+            <ol>
+                <li><strong>Hugs at alt blir verande:</strong> Ikkje legg ut ting i sinne eller for å ta hemn. Tenk over at det du legg ut i dag, kan sjåast av arbeidsgjevarar i framtida.</li>
+                <li><strong>Spør alltid først:</strong> Aldri legg ut bilete eller video av venner, medelevar eller andre utan å spørje om lov først. Eit "nei" betyr nei.</li>
+                <li><strong>Ikkje spre falske rykte:</strong> Sjekk om det du deler faktisk er sant. Å dele løgner eller "fake news" kan skade andre og øydeleggje din eigen truverd.</li>
+                <li><strong>Styr unna gapestokken:</strong> Ikkje bli med på å henge ut eller mobbe nokon i kommentarfelta, sjølv om "alle andre gjer det".</li>
+                <li><strong>Ver tydeleg på kva som er reklame:</strong> Får du betalt eller sponsa produkt for å vise fram noko på TikTok? Då MÅ du merke det tydeleg med "Reklame", slik at følgarane dine ikkje blir lurte.</li>
+                <li><strong>Vis respekt ved ulukker:</strong> Viss du ser ei ulukke, ikkje dra fram mobilen for å filme skadde personar til Snapchat. Vis respekt og ring etter hjelp i staden.</li>
+            </ol>
+        </article>
+
+        <article class="card hidden-scroll">
+            <h2>Oppgåve 4: Caser om presseetikk</h2>
+            
+            <h3>Case 1: Bilete av hus som brenn</h3>
+            <p><strong>VVP-punkt:</strong> 4.6 (Ta omsyn til korleis omtale av ulykker og kriminalsaker verkar på offer og pårørande).</p>
+            <p><strong>Rett/Feil:</strong> Det er i utgangspunktet rett å dokumentere ein brann fordi det er ei nyhendesak. Men det er feil viss bilete avslører kven som bur der, før dei pårørande er varsla.</p>
+            <p><strong>Rett løysing:</strong> Avisa bør publisere eit oversiktsbilete som viser brannen på avstand, slik at huset ikkje umiddelbart kan kjennast igjen av folk utanfor nærområdet, og vente med detaljar til politiet bekreftar at alle er i tryggleik.</p>
+
+            <h3>Case 2: Lekt bilete i voldssak</h3>
+            <p><strong>VVP-punkt:</strong> 4.7 (Identifisering i straffbare forhold) og 4.14/4.1 (Ikkje forhandsdømme, beskytte mot sjokk). </p>
+            <p><strong>Rett/Feil:</strong> Feil. Sjølv om biletet eksisterer på nettet, skal redaktørstyrte medium ikkje spreie grafiske eller lekka bilete som avslører identiteten til offer eller mistenkt før ei rettssak, eller som viser grov vald.</p>
+            <p><strong>Rett løysing:</strong> Media kan skrive om at eit bilete har lekka og skapt reaksjonar, men skal ikkje vise biletet eller lenke til det. Dei må sladde alle detaljar viss biletet i det heile tatt må visast for kontekst.</p>
+
+            <h3>Case 3: Intervju med barn utan føresette</h3>
+            <p><strong>VVP-punkt:</strong> 4.8 (Omsyn til barn).</p>
+            <p><strong>Rett/Feil:</strong> Feil. Barn har ikkje den same evna til å forstå konsekvensane av å uttale seg til media som vaksne har.</p>
+            <p><strong>Rett løysing:</strong> Journalisten må kontakte foreldra/føresette og få deira godkjenning før intervjuet blir gjort og publisert. Samtidig skal journalisten lytte til barnet, for barn har også rett til å bli høyrt – men tryggleiken til barnet kjem først.</p>
+        </article>
+
+        <article class="card hidden-scroll">
+            <h2>Oppgåve 5: Pressa sin sjølvjustis – korleis fungerer den?</h2>
+            
+            <p>At pressa har <strong>sjølvjustis</strong> betyr at det ikkje er staten, politiet eller domstolane som dikterer kva som kan og ikkje kan publiserast på førehand, men at pressa sjølv har laga sine eigne strenge, etiske retningslinjer – Vær Varsom-plakaten. Denne <strong>ansvarlege redaksjonsmodellen</strong> sikrar at ei uavhengig presse kan fungere fritt. Det betyr at redaktøren i eit mediehus tek ansvaret for alt innhaldet.</p>
+            
+            <p>Sjølv om det er sjølvjustis, trengst det ein dommar. Her kjem <strong>PFU (Pressens faglige utvalg)</strong> inn. PFU er eit klageorgan der vanlege folk, organisasjonar eller institusjonar kan klage viss dei meiner ei avis eller tv-kanal har brote god presseskikk. Viss eit mediehus blir felt i PFU, er straffa offentleg skam; dei må publisere fellelsen godt synleg i eigne medium. Dette fungerer veldig godt fordi media lever av <strong>truverd</strong>.</p>
+            
+            <p>Eit sentralt punkt i presseetikken er eit tydeleg skilje mellom reklame og redaksjonelt innhold (VVP kapittel 2). Viss ein lesar ikkje veit om ein artikkel om ein ny mobiltelefon er betalt av Apple eller om det er journalisten si ærlege meining, mister media si <strong>uavhengigheit</strong> og sitt truverd. Det må alltid vere tydeleg merka kva som er kjøpt innhald og kva som er fri journalistikk.</p>
+
+            <p>Totalt sett bidreg dette systemet til høg tillit i samfunnet. I land der staten kontrollerer pressa, veit ein aldri kven som snakkar sant. I Noreg bidreg konsept som <strong>pressefridom</strong> og <strong>kjeldevern</strong> (retten journalistane har til å beskytte hemmelege varslarar) til at vi stol på nyheitene. Vi veit at sjølv om media av og til gjer feil, har dei eit ope system for å straffe seg sjølv og rette opp i feila gjennom PFU.</p>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Min Skuleportefølje - Nicklas, 1IMA Stord VGS.</p>
+    </footer>
+
+</body>
+</html>
